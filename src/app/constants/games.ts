@@ -120,6 +120,21 @@ export const games: Game[][] = [
   {"spread": 6.0, "away": "JAX", "home": "NYG"},
   {"spread": -3.0, "away": "MIN", "home": "SF"},
   {"spread": 6.0, "away": "CIN", "home": "WSH"}
+],
+[
+  {"spread": 6.5, "away": "DET", "home": "ATL"},
+  {"spread": -3.0, "away": "JAX", "home": "CHI"},
+  {"spread": 7.0, "away": "CIN", "home": "CLE"},
+  {"spread": 3.5, "away": "WSH", "home": "TEN"},
+  {"spread": 6.0, "away": "GB", "home": "NO"},
+  {"spread": 7.0, "away": "SF", "home": "NYG"},
+  {"spread": -6.0, "away": "LAC", "home": "TB"},
+  {"spread": -17.5, "away": "MIA", "home": "DEN"},
+  {"spread": 3.5, "away": "PHI", "home": "ARI"},
+  {"spread": -7.0, "away": "CAR", "home": "MIN"},
+  {"spread": 8.5, "away": "BUF", "home": "NE"},
+  {"spread": 2.5, "away": "HOU", "home": "PIT"},
+  {"spread": -7.0, "away": "DAL", "home": "SEA"}
 ]
 ]
 
@@ -136,6 +151,6 @@ export const weekIdToWeekNumber: WeekNumberData[] = [
     { weekId: 9, seasonType: 2 },
     { weekId: 10, seasonType: 2 },
     { weekId: 11, seasonType: 2 },
-
+    { weekId: 13, seasonType: 2 },
 ]
 
